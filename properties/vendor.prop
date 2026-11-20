@@ -210,6 +210,9 @@ ro.incremental.enable=yes
 # Keystore
 ro.hardware.keystore_desede=true
 
+# Location
+persist.vendor.sys.location.xtra.native_download=false
+
 # Media
 debug.c2.use_dmabufheaps=1
 debug.stagefright.c2inputsurface=-1
