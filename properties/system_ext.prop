@@ -30,6 +30,9 @@ sys.brightness.disable_gamma_conversion=true
 # DPM
 persist.vendor.dpm.feature=11
 
+# GPS
+persist.vendor.sys.location.xtra.native_download=false
+
 # Horae
 persist.sys.horae.enable=1
 
