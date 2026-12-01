@@ -256,16 +256,8 @@ vendor/etc/display/DPU970.xml
 vendor/etc/display/DPU980.xml
 vendor/etc/display/DPU9__.xml
 vendor/etc/display/advanced_sf_offsets.xml
-vendor/etc/display/camera_alignments.json
-vendor/etc/display/cpu_alignments.json
-vendor/etc/display/default_alignments.json
-vendor/etc/display/display_alignments.json
-vendor/etc/display/formats.json
-vendor/etc/display/graphics_alignments.json
 vendor/etc/display/pipe_config_DPU11__.xml
 vendor/etc/display/thermallevel_to_fps.xml
-vendor/etc/display/ubwc_alignments.json
-vendor/etc/display/video_alignments.json
 vendor/etc/display/vtdr6130_amoled_cmd_mode_dsi_visionox_panel_with_DSC.json
 
 # Display firmware
