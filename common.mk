@@ -429,6 +429,7 @@ PRODUCT_PACKAGES += \
     sensors.oplus
 
 $(call soong_config_set_bool,OPLUS_SENSORS,ENABLE_FUSIONLIGHT,true)
+$(call soong_config_set_bool,OPLUS_SENSORS,ENABLE_STEPKEEPALIVE,true)
 
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.sensor.accelerometer.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.sensor.accelerometer.xml \
