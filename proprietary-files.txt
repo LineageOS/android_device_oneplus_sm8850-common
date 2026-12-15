@@ -1,5 +1,5 @@
 ## All proprietary files from this list, unless pinned and noted otherwise,
-## are from OnePlus 15 (CPH2745_17.0.1.201(EX01)).
+## are from OnePlus 15 (CPH2745_17.0.2.301(EX01)).
 
 # ACDB
 vendor/etc/acdbdata/haptics_data/tuning_data/haptics_rx_tuning_0_cdp.bin
