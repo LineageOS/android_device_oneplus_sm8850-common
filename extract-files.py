@@ -62,7 +62,6 @@ blob_fixups: blob_fixups_user_type = {
         'odm/bin/hw/vendor.oplus.hardware.biometrics.fingerprint@2.1-service_uff',
         'odm/lib64/libdisplayfossfeature_nature.so',
         'odm/lib64/libstc_color_feature.so',
-        'vendor/lib64/hw/libaudioeffecthal.qti.so',
     ): blob_fixup()
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v36.so'),
     'odm/etc/gps.conf': blob_fixup()
@@ -101,7 +100,9 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace(r'(\s*)(<name>android.hardware.media.c2</name>)(?:\s*<version>\d+</version>)?', r'\1\2\1<version>2</version>'),
     'vendor/etc/vintf/manifest/qms-saidl.xml': blob_fixup()
         .regex_replace(r'\s*<hal format="aidl">\s*<name>vendor\.qti\.data\.dmapconsent</name>\s*<version>2</version>\s*<fqname>IService/default</fqname>\s*</hal>', ''),
-    'vendor/lib64/libaudioserviceexampleimpl.so': blob_fixup()
+    'vendor/lib64/hw/android.hardware.bluetooth.audio_sw.so': blob_fixup()
+        .replace_needed('libaudioserviceexampleimpl.so', 'libaudioserviceexampleimpl_vendor.so'),
+    'vendor/lib64/libaudioserviceexampleimpl_vendor.so': blob_fixup()
         .add_needed('libaudioutils_shim.so')
         .add_needed('libbluetooth_audio_session_aidl_shim.so'),
     'vendor/lib64/libqcodec2_core.so': blob_fixup()

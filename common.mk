@@ -48,12 +48,17 @@ PRODUCT_PACKAGES += \
     libagm_pcm_plugin \
     libagmipcservice \
     libalsautilsv2.vendor \
+    libar-pal \
     libaudiochargerlistener \
+    libaudiocorehal.default \
+    libaudiocorehal.qti \
+    libaudioeffecthal.qti \
     libaudioplatformconverter.qti \
     libaudioutils_shim \
     libbatterylistener \
     libbluetooth_audio_session_aidl_shim \
     libbundleaidl \
+    libdev_bt \
     libdev_display \
     libdev_dummy \
     libdev_ec_ref \
@@ -67,6 +72,7 @@ PRODUCT_PACKAGES += \
     libdev_headset_mic \
     libdev_headset_va \
     libdev_proxy \
+    libdev_speaker \
     libdev_speaker_mic \
     libdev_ultrasound \
     libdev_usb \
@@ -85,17 +91,25 @@ PRODUCT_PACKAGES += \
     libqcomvoiceprocessing \
     libreverbaidl \
     libsession_agm \
+    libsession_compress \
+    libsession_compress_config \
+    libsession_pcm \
+    libsession_pcm_config \
+    libsession_voice \
+    libsession_voice_config \
     libsoundtriggerhal.qti \
     libstream_acd \
     libstream_asr \
     libstream_calltranslation \
     libstream_common \
     libstream_commonproxy \
+    libstream_compress \
     libstream_contextproxy \
     libstream_dummy \
     libstream_haptics \
     libstream_incall \
     libstream_nontunnel \
+    libstream_pcm \
     libstream_sensorpcmdata \
     libstream_sensorrenderer \
     libstream_soundtrigger \
@@ -106,14 +120,7 @@ PRODUCT_PACKAGES += \
     qtiaudiohalvendorextn \
     sva_plugin
 
-$(call soong_config_set,qtiaudio,extra_device_virtuals,4)
-$(call soong_config_set,qtiaudio,extra_out_devices,1)
-$(call soong_config_set,qtiaudio,extra_in_devices,1)
-$(call soong_config_set,qtiaudio,extra_stream_state_words,1)
-$(call soong_config_set_bool,qtiaudio,nonvirtual_stream_isinitialized,true)
-$(call soong_config_set_bool,qtiaudio,no_stream_mixer_event_callback,true)
-$(call soong_config_set_bool,qtiaudio,payload_builder_custom_codec_format,true)
-$(call soong_config_set_bool,qtiaudio,stream_ecns_tag,true)
+$(call soong_config_set_bool,qtiaudio,pal_oplus_speaker_protection,true)
 
 AUDIO_HAL_DIR := hardware/qcom-caf/sm8850/audio/primary-hal
 CONFIG_HAL_SRC_DIR := $(AUDIO_HAL_DIR)/configs/canoe
@@ -131,8 +138,7 @@ PRODUCT_COPY_FILES += \
     $(CONFIG_HAL_SRC_DIR)/microphone_characteristics.xml:$(TARGET_COPY_OUT_VENDOR)/etc/microphone_characteristics.xml \
     $(CONFIG_HAL_SRC_DIR)/vendor_audio_interfaces.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vendor_audio_interfaces.xml \
     $(CONFIG_PAL_SRC_DIR)/Hapticsconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/Hapticsconfig.xml \
-    $(CONFIG_PAL_SRC_DIR)/card-defs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/card-defs.xml \
-    $(CONFIG_PAL_SRC_DIR)/usecaseKvManager.xml:$(TARGET_COPY_OUT_VENDOR)/etc/usecaseKvManager.xml
+    $(CONFIG_PAL_SRC_DIR)/card-defs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/card-defs.xml
 
 PRODUCT_COPY_FILES += \
     frameworks/av/services/audiopolicy/config/r_submix_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/r_submix_audio_policy_configuration.xml \

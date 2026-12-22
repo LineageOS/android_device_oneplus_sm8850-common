@@ -33,6 +33,7 @@ vendor/lib/rfsa/adsp/nearby.so
 # Audio
 vendor/lib64/libadm.so
 vendor/lib64/libaudio_log_utils.so
+vendor/lib64/libaudioserviceexampleimpl.so:vendor/lib64/libaudioserviceexampleimpl_vendor.so;DISABLE_DEPS;FIX_SONAME
 vendor/lib64/libdsd2pcm.so
 vendor/lib64/libqtigefar.so;DISABLE_DEPS
 
@@ -40,12 +41,6 @@ vendor/lib64/libqtigefar.so;DISABLE_DEPS
 vendor/etc/vintf/manifest/qasr_vintf.xml
 vendor/lib64/libqasr.so
 vendor/lib64/vendor.qti.hardware.qasr-V3-ndk.so
-
-# Audio (HAL)
-vendor/lib64/hw/libaudiocorehal.default.so;DISABLE_DEPS;REQUIRED=manifest_audiocorehal_default.xml
-vendor/lib64/hw/libaudiocorehal.qti.so;DISABLE_DEPS
-vendor/lib64/hw/libaudioeffecthal.qti.so;DISABLE_DEPS;REQUIRED=audioeffectservice_qti.xml
-vendor/lib64/libaudioserviceexampleimpl.so;DISABLE_DEPS
 
 # Audio (Listen)
 vendor/etc/vintf/manifest/Manifest_IListenSoundModel.xml
@@ -60,25 +55,8 @@ vendor/lib64/liblistensoundmodelaidl.so
 vendor/lib64/vendor.qti.hardware.ListenSoundModelAidl-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.ListenSoundModelAidl-V2-ndk.so
 
-# Audio (Oplus)
-vendor/lib64/libopluspal.so
-vendor/lib64/libopluspal_wls_charger.so
-
 # Audio (PAL)
 vendor/lib64/libPeripheralStateUtils.so
-vendor/lib64/libar-pal.so
-vendor/lib64/libarmemlog.so
-vendor/lib64/libdev_bt.so
-vendor/lib64/libdev_speaker.so
-vendor/lib64/libsession_ar.so
-vendor/lib64/libsession_compress.so
-vendor/lib64/libsession_compress_config.so
-vendor/lib64/libsession_pcm.so
-vendor/lib64/libsession_pcm_config.so
-vendor/lib64/libsession_voice.so
-vendor/lib64/libsession_voice_config.so
-vendor/lib64/libstream_compress.so
-vendor/lib64/libstream_pcm.so
 
 # Audio models
 vendor/etc/models/acd/conv_detection.eai
